@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://il1rian.github.io/sitemap.xml

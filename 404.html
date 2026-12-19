@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Signal Lost // il1rian</title>
+  <meta name="theme-color" content="#030816">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .lost {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100svh;
+      padding: 120px 24px 80px;
+      text-align: center;
+    }
+    .lost__code {
+      margin: 0;
+      background: linear-gradient(180deg, #f6fdff 0%, #c3f2ff 28%, #4a9cff 68%, #0d47b5 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-size: clamp(6rem, 26vw, 15rem);
+      font-weight: 700;
+      letter-spacing: -0.09em;
+      line-height: 0.8;
+      filter: drop-shadow(0 0 34px rgba(47, 123, 255, 0.35));
+    }
+    .lost__title {
+      margin: 22px 0 0;
+      font-size: clamp(1.6rem, 5vw, 2.4rem);
+      letter-spacing: -0.04em;
+    }
+    .lost__text {
+      max-width: 430px;
+      margin: 14px auto 26px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .lost__terminal {
+      width: min(470px, 100%);
+      margin: 0 auto 30px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: rgba(2, 8, 20, 0.82);
+      overflow: hidden;
+      text-align: left;
+    }
+    .lost__terminal div {
+      padding: 14px 17px;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      line-height: 1.9;
+    }
+    .lost__terminal div:last-child { border-bottom: 0; }
+    .lost__terminal span { color: var(--cyan); }
+    .lost__terminal em { color: var(--muted-2); font-style: normal; }
+    .lost__home { margin-top: 4px; }
+    .lost .hud { display: none; }
+  </style>
+</head>
+<body>
+  <div class="fx" aria-hidden="true">
+    <div class="fx__aurora fx__aurora--a"></div>
+    <div class="fx__aurora fx__aurora--b"></div>
+    <div class="fx__aurora fx__aurora--c"></div>
+    <div class="fx__grid"></div>
+    <div class="fx__beams"></div>
+    <div class="fx__orbits"><i></i><i></i><i></i></div>
+    <div class="fx__stars"></div>
+    <div class="fx__scanlines"></div>
+    <div class="fx__noise"></div>
+    <div class="fx__vignette"></div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="il1rian — home">
+      <span class="brand__mark" aria-hidden="true">i</span>
+      <span class="brand__text">il1rian</span>
+      <span class="brand__meta">// SYS</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/#repos">projects</a>
+      <a href="https://github.com/il1rian" target="_blank" rel="noopener noreferrer">github <span aria-hidden="true">↗</span></a>
+    </nav>
+    <span></span>
+  </header>
+
+  <main class="lost">
+    <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> CONNECTION LOST // 404</p>
+    <p class="lost__code" aria-hidden="true">404</p>
+    <h1 class="lost__title">this page went dark.</h1>
+    <p class="lost__text">The signal you're looking for doesn't exist, moved, or was never here in the first place.</p>
+
+    <div class="lost__terminal" aria-label="Terminal error">
+      <div><span>$</span> ping <em>requested-page</em></div>
+      <div><em>// no route to host. returning to base.</em></div>
+    </div>
+
+    <a class="btn btn--primary lost__home" href="/">BACK TO BASE <span aria-hidden="true">↗</span></a>
+  </main>
+</body>
+</html>
